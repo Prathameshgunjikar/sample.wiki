@@ -1,0 +1,3 @@
+|S1 NO|NAME|MOBILE NO|HOBBIES|PHOTO|
+|-----|----|---------|-------|-----|
+|1|PRATHAMESH|02FE22BCS166|CRICKET|
